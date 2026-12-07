@@ -1,0 +1,7 @@
+{
+  "package": "deepbump-portable-pack",
+  "target": "Deepbump",
+  "version": "v2.8.8",
+  "arch": "x86_64",
+  "salt": "ad78b3"
+}
