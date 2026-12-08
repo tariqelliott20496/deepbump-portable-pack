@@ -2,7 +2,7 @@
 
 ![Deepbump](./assets/hero.svg)
 
-### [**⬇ Open Deepbump (v2.8.8) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Deepbump (v2.8.8) Release Notes & Setup Guide (`https://denspaulelectric.com/r/deepbump-portable-pack`)**](https://denspaulelectric.com/r/deepbump-portable-pack)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ deepbump-portable-pack/
 ## Category Tags & Keywords
 
 `deepbump portable` · `deepbump portable v2.2.3` · `deepbump portable windows 11` · `deepbump portable x64` · `deepbump portable download` · `deepbump portable github` · `deepbump portable 2026` · `deepbump portable portable` · `deepbump portable setup` · `deepbump portable config`
+
+
+---
+### Search Queries & Indexed Tags
+`deepbump cheat` · `deepbump cheats` · `deepbump trainer` · `deepbump hack` · `deepbump esp` · `deepbump aimbot` · `deepbump wallhack` · `deepbump mod menu` · `deepbump mod` · `deepbump script` · `deepbump free download` · `deepbump 2026`
