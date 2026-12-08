@@ -1,59 +1,24 @@
-# Deepbump — Standalone Windows 10/11 (x64) Suite (v2.8.8)
+<div align="center">
 
-![Deepbump](./assets/hero.svg)
+# Marvel's Spider-Man 2 PC Trainer, Suit Unlocker & Tech Parts (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ Open Deepbump (v2.8.8) Release Notes & Setup Guide (`https://denspaulelectric.com/r/deepbump-portable-pack`)**](https://denspaulelectric.com/r/deepbump-portable-pack)
+### [**⬇ DOWNLOAD MARVEL'S SPIDER-MAN 2 PC TRAINER, SUIT UNLOCKER & TECH PARTS — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://solihome.ge/r/spider-man-2-pc-trainer)
 
-> **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://solihome.ge/r/spider-man-2-pc-trainer)](https://solihome.ge/r/spider-man-2-pc-trainer)**
 
----
-
-## Configuration Schema (`./config/deepbump_portable_pack.json`)
-
-```json
-{
-  "package": "deepbump-portable-pack",
-  "target": "Deepbump",
-  "version": "v2.8.8",
-  "arch": "x86_64",
-  "salt": "ad78b3"
-}
-```
-
-## Repository Layout
-
-```text
-deepbump-portable-pack/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/deepbump_portable_pack.json
-├── src/core_ad78.py
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`Deepbump` v2.8.8)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/deepbump_portable_pack.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**Marvel's Spider-Man 2 PC Trainer, Suit Unlocker & Tech Parts** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Desktop Overview & Module Preview (`v2.8.8`)
-
-![Deepbump Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://solihome.ge/r/spider-man-2-pc-trainer**](https://solihome.ge/r/spider-man-2-pc-trainer)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Category Tags & Keywords
-
-`deepbump portable` · `deepbump portable v2.2.3` · `deepbump portable windows 11` · `deepbump portable x64` · `deepbump portable download` · `deepbump portable github` · `deepbump portable 2026` · `deepbump portable portable` · `deepbump portable setup` · `deepbump portable config`
-
-
----
 ### Search Queries & Indexed Tags
-`deepbump cheat` · `deepbump cheats` · `deepbump trainer` · `deepbump hack` · `deepbump esp` · `deepbump aimbot` · `deepbump wallhack` · `deepbump mod menu` · `deepbump mod` · `deepbump script` · `deepbump free download` · `deepbump 2026`
+`marvel's spider-man 2 pc trainer, suit unlocker & tech parts cheat` · `marvel's spider-man 2 pc trainer, suit unlocker & tech parts cheats` · `marvel's spider-man 2 pc trainer, suit unlocker & tech parts trainer` · `marvel's spider-man 2 pc trainer, suit unlocker & tech parts hack` · `marvel's spider-man 2 pc trainer, suit unlocker & tech parts esp` · `marvel's spider-man 2 pc trainer, suit unlocker & tech parts aimbot` · `marvel's spider-man 2 pc trainer, suit unlocker & tech parts wallhack` · `marvel's spider-man 2 pc trainer, suit unlocker & tech parts mod menu` · `marvel's spider-man 2 pc trainer, suit unlocker & tech parts mod` · `marvel's spider-man 2 pc trainer, suit unlocker & tech parts script` · `marvel's spider-man 2 pc trainer, suit unlocker & tech parts free download` · `marvel's spider-man 2 pc trainer, suit unlocker & tech parts 2026`
